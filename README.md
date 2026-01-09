@@ -1,16 +1,33 @@
-# React + Vite
+🖥️ Salty — Landing Page 🌿 Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Salty is a user-friendly, visually appealing travel website built from a Figma design. It features smooth hover interactions, functional navigation links, and a responsive layout optimized for only desktop screen sizes.
 
-Currently, two official plugins are available:
+Built with React + Vite and Tailwind CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ - Clean, minimal design from Figma
+ - Desktop version only
+ - Smooth navigation & hover effects
+ - Built using React + Tailwind CSS
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🧩 Tech Stack
+
+- React + Vite
+- Tailwind CSS
+- JavaScript (ES6+)
+- HTML5 & CSS3
+
+
+🧠 What I Learned
+
+- Translating Figma designs into functional web layouts
+- Structuring React components effectively
+- Implementing reusability with custom Button components
+
+
+Screenshot:
+
+![travel_app](https://github.com/user-attachments/assets/7d92b82e-78b3-4684-9d74-99156acf11c3)
